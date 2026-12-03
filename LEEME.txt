@@ -1,0 +1,43 @@
+PROYECTO TFG
+
+Aplicación independiente de descarga de YouTube para Windows.
+Solo incluye enlace, formato, descarga, progreso de actividad y guardado.
+
+EJECUTAR
+Haz doble clic en Iniciar.cmd. Usa el JAR incluido en dist/ProyectoTfg.jar.
+También puedes abrir esta carpeta como proyecto Maven en NetBeans y pulsar F6.
+Necesita Java 17 o posterior; en este equipo usa el JDK de NetBeans.
+
+USAR
+1. Pega un enlace de YouTube.
+2. Selecciona MP3, WAV o MP4 (vídeo con sonido).
+3. Pulsa Descargar.
+4. Al terminar, elige dónde guardar el archivo.
+
+HERRAMIENTAS
+tools/yt-dlp/yt-dlp.exe: descarga.
+tools/ffmpeg/bin/ffmpeg.exe y ffprobe.exe: conversión y unión de vídeo/audio.
+tools/node/node.exe: ejecución JavaScript que necesita yt-dlp.
+Son copias locales de las herramientas del proyecto original.
+Los ejecutables están incluidos en GitHub mediante Git LFS.
+Para clonar el proyecto completo sigue las instrucciones de README.md.
+Conserva la carpeta tools junto al proyecto si lo mueves.
+No necesita JavaFX, Essentia, npm ni una base de datos.
+La descarga necesita Internet. La barra indica actividad, no porcentaje.
+
+COMPILAR
+Ejecuta Compilar.ps1 o utiliza Clean and Build en NetBeans.
+El resultado es target/ProyectoTfg.jar.
+Compilar.ps1 también actualiza dist/ProyectoTfg.jar.
+
+ORGANIZACIÓN
+Aplicacion.java: inicio.
+ui/VentanaDescargas.java: interfaz Swing plana.
+ui/VentanaDescargas.form: formulario visual de NetBeans.
+Para editar: abre VentanaDescargas.java y pulsa Design.
+Modifica los componentes desde Design y los eventos desde Source.
+No edites a mano initComponents ni borres el archivo .form.
+service/DescargaService.java: funciones de descarga extraídas de BeatAnalyzer.
+service/Rutas.java: localización de las herramientas.
+
+Esta carpeta es un proyecto aparte. No modifica BeatAnalyzer.

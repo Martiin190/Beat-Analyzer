@@ -1,0 +1,8 @@
+Herramientas de terceros incluidas para ejecutar el prototipo en Windows.
+
+yt-dlp: https://github.com/yt-dlp/yt-dlp
+FFmpeg: https://ffmpeg.org/ - compilación de https://www.gyan.dev/ffmpeg/builds/
+Node.js: https://nodejs.org/ - código fuente en https://github.com/nodejs/node
+
+Consulta las licencias y el README de cada herramienta.
+Las herramientas originales se conservan en sus respectivos proyectos.
